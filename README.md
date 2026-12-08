@@ -1,29 +1,61 @@
-Hey there, I'm Hardik Vishwakarma 👋
-Aspiring Developer | Beginner | Learning by Building
-I'm starting my journey in software development and exploring how ideas turn into useful projects.
-� � :::
-🧑‍💻 About Me
-🌱 Currently learning programming and software development fundamentals.
-💻 Exploring C++, Flutter, Dart, SQL, HTML and CSS.
-🛠️ Interested in building apps and practical projects.
-🎯 My goal is to become a skilled software developer through consistent practice.
-⚡ I believe in learning one concept, writing code, and improving every day.
-🧰 Tech I'm Exploring
-<p>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />{=html} <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />{=html} <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />{=html} <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />{=html} <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />{=html} <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />{=html} <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />{=html} <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />{=html}
-</p>
-🚀 Projects
-I'm building my skills one project at a time. Check back as I add more work here!
-<!-- Replace these examples with your real repositories when you publish projects. -->
-Coming soon: Beginner-friendly C++ practice programs.
-Coming soon: Small Flutter UI experiments.
-Coming soon: SQL practice and database exercises.
-📊 GitHub Stats
-<!-- These cards populate automatically after you replace YOUR_GITHUB_USERNAME. -->
-<p>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="Hardik's GitHub stats" />{=html} <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />{=html}
-</p>
-<p>
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />{=html}
-</p>
-Thanks for visiting my profile! :::
+👋 Hi, I'm Hardik Vishwakarma
+
+Aspiring Software Developer | C++ | Flutter | Dart
+
+Welcome to my GitHub profile! I'm a passionate beginner developer focused on learning, building, and improving every day.
+
+---
+
+🚀 About Me
+
+- 🎓 Learning programming and software development.
+- 💻 Exploring C++, Flutter, Dart, SQL, HTML and CSS.
+- 📱 Interested in mobile app development.
+- 🧠 Improving my problem-solving and coding skills.
+- 🎯 Goal: Become a skilled software developer.
+- ⚡ Believe in learning by building real projects.
+
+---
+
+🛠️ Tech Stack
+
+"C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+"Dart" (https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+"Flutter" (https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+"MySQL" (https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+📌 Featured Projects
+
+Project| Description
+🎬 Cinebox| Movie and entertainment app concept
+💻 C++ Practice| Programming and problem-solving
+🗄️ SQL Practice| Database and SQL exercises
+
+More projects coming soon!
+
+---
+
+📊 GitHub Statistics
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=hardikxz8-code&show_icons=true&theme=tokyonight&hide_border=true)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=hardikxz8-code&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+🌐 Connect With Me
+
+""GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/hardikxz8-code)
+
+---
+
+💡 Developer Mindset
+
+«"Great developers are not born. They are built through consistency, curiosity, and code."»
+
+⭐ Thanks for visiting my profile!
