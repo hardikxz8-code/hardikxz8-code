@@ -26,8 +26,4 @@ Coming soon: SQL practice and database exercises.
 <p>
 <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />{=html}
 </p>
-🤝 Let's Connect
-GitHub: @YOUR_GITHUB_USERNAME
-::: {align="center"}
-"Small steps every day lead to big results." 🚀
 Thanks for visiting my profile! :::
